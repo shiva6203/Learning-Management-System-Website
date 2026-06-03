@@ -36,7 +36,7 @@ const Footer = () => {
 
       </div>
       <p className="py-4 text-center text-xs md:text-sm text-white/60">
-        Copyright 2024 © BaikaniShiva. All Right Reserved.
+        Copyright 2026 © BaikaniShiva. All Right Reserved.
       </p>
     </footer>
   );
